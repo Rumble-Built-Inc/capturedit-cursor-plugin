@@ -13,6 +13,7 @@
 | Publisher | Rumble Built, Inc. |
 | Contact | support@gotcaptured.com |
 | Short description | Your CapturedIt library in Cursor |
+| **Logotype URL** | `https://khjjwpceloakitfrbkka.supabase.co/storage/v1/object/public/branding/logos/capturedit-logotype.png` |
 | Homepage | https://gotcaptured.com |
 | Support | https://gotcaptured.com/support |
 | Privacy | https://gotcaptured.com/privacy |
