@@ -1,14 +1,14 @@
 # Cursor Marketplace — submit-ready notes
 
 **Submit at:** https://cursor.com/marketplace/publish  
-**Public repo:** https://github.com/thatguyjross/capturedit-cursor-plugin  
+**Public repo:** https://github.com/Rumble-Built-Inc/capturedit-cursor-plugin  
 **Canonical monorepo path:** `packaging/cursor-plugin/`
 
 ## Paste into portal
 
 | Field | Value |
 |-------|--------|
-| Repository URL | `https://github.com/thatguyjross/capturedit-cursor-plugin` |
+| Repository URL | `https://github.com/Rumble-Built-Inc/capturedit-cursor-plugin` |
 | Plugin name | `capturedit` |
 | Publisher | Rumble Built, Inc. |
 | Contact | support@gotcaptured.com |

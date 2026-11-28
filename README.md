@@ -16,7 +16,7 @@ Use your CapturedIt library inside Cursor via remote MCP and OAuth — search ca
 2. When prompted, sign in with **your** CapturedIt account and grant library access.
 3. Ask Cursor to search your library or `list_libraries`.
 
-Public package repo (marketplace source): https://github.com/thatguyjross/capturedit-cursor-plugin
+Public package repo (marketplace source): https://github.com/Rumble-Built-Inc/capturedit-cursor-plugin
 
 ### Manual remote MCP
 
