@@ -1,0 +1,22 @@
+{
+  "name": "capturedit",
+  "version": "1.0.0",
+  "description": "Your CapturedIt library in Cursor — search notes, links, screenshots, and voice, then ask with sources or save new items.",
+  "author": {
+    "name": "Rumble Built, Inc.",
+    "email": "support@gotcaptured.com"
+  },
+  "homepage": "https://gotcaptured.com",
+  "repository": "https://github.com/thatguyjross/capturedit-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "library",
+    "mcp",
+    "notes",
+    "search",
+    "knowledge",
+    "bookmarks",
+    "capturedit"
+  ],
+  "logo": "assets/logo.png"
+}
